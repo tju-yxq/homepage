@@ -25,7 +25,7 @@ author:
   name             : "Yu Xinqiang"
   avatar           : "/images/avatar.png"
   bio              : "Undergraduate in Cyberspace Security"
-  description      : "Undergraduate student in Cyberspace Security at Tianjin University, working on trustworthy AI and LLM safety."
+  description      : "Undergraduate student in Cyberspace Security at Tianjin University, working on AI for AI, LLM safety, and multi-agent systems."
   location         : "Tianjin, China"
   employer         :
   pubmed           :
@@ -65,7 +65,7 @@ author_zh:
   name             : "喻新强"
   avatar           : "/images/avatar.png"
   bio              : "网络空间安全专业本科生"
-  description      : "天津大学网络空间安全专业本科生，研究方向为可信人工智能与大模型安全。"
+  description      : "天津大学网络空间安全专业本科生，研究方向为 AI for AI、大模型安全与多智能体系统。"
   location         : "中国 天津"
   employer         :
   email            : "3023209091@tju.edu.cn"

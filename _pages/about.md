@@ -12,12 +12,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am **Xinqiang Yu** (喻新强), an undergraduate student in Cyberspace Security at [Tianjin University](https://www.tju.edu.cn/) (2024 -- 2028). My research interests lie in **trustworthy AI and LLM safety**, with a focus on multi-turn and personalized interaction scenarios, as well as high-performance AI systems and secure software engineering. I enjoy building systems that connect rigorous reasoning with practical engineering.
+I am **Xinqiang Yu** (喻新强), an undergraduate student in Cyberspace Security at [Tianjin University](https://www.tju.edu.cn/) (2024 -- 2028). My research interests focus on **AI for AI**, **LLM Safety**, and **Multi-Agent Systems**. I enjoy building systems that connect rigorous reasoning with practical engineering.
 
 My research interests include:
-- Trustworthy AI: LLM safety, alignment, jailbreak defense, personalized adaptation
-- AI systems: inference optimization, model serving, high-performance deployment
-- Cyberspace security: secure software, system security, applied security
+- **AI for AI** — automating AI research with AI. My work includes **AutoSFT**, a multi-agent harness that automates SFT data research by iteratively rewriting the training data recipe while the training stack stays frozen, and **equiNAS**, a typed DSL for certified evolution of equivariant architectures, where every LLM-proposed mutation is machine-checked for type safety, equivariance, and dimension consistency before any GPU time is spent.
+- **LLM Safety** — post-training safety alignment of large language models: safety-aware preference optimization, personalized safety adaptation, and multi-turn jailbreak robustness, explored through a research internship on personalized LLM safety at China Mobile.
+- **Multi-Agent Systems** — multi-agent collaboration for security and competition. Previously: an adversarial multi-agent scoring system (China Collegiate Computer Design Competition) and multi-agent RL (NeurIPS Lux AI Challenge, Kaggle bronze). Currently: building an **AutoHunter-style multi-agent system for automated SRC vulnerability discovery**, with specialized agents for target collection, tool-driven reconnaissance, exploitability review, and mass-exploitation checking — humans only as final reviewers.
 
 <span class='anchor' id='news'></span>
 
@@ -27,6 +27,7 @@ My research interests include:
 
 ## 📄 Paper News
 
+- *2026.04* 🎉 Our paper "Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents" was published at the **KnowFM Workshop @ ACL 2026**. [[Paper]](https://aclanthology.org/2026.knowfm-1.10/)
 - *2026.03* Completed a research internship on personalized LLM safety and trustworthy alignment at China Mobile.
 - *2025.10* Started research on inference performance analysis of text-to-video generation models at the Networked Systems Lab.
 <!-- Template for future updates — copy the line below and edit it:
@@ -59,7 +60,8 @@ My research interests include:
 
 # 📝 Publications
 
-Coming soon — ongoing work on personalized LLM safety and inference performance of text-to-video models.
+- Jianing Zhao, Xiaoquan Zhi, `Xinqiang Yu`. Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents. *KnowFM Workshop @ ACL 2026*.  
+[[Paper]](https://aclanthology.org/2026.knowfm-1.10/) [[PDF]](https://aclanthology.org/2026.knowfm-1.10.pdf)
 
 <!-- Template for publications — copy, uncomment and edit:
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Venue 2026</div><img src='/images/paper-thumb.png' alt="sym" width="100%"></div></div>
