@@ -1,0 +1,32 @@
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <button><div class="navicon"></div></button>
+        <ul class="visible-links">
+          {% if page.lang == 'zh' %}
+            {% assign nav_items = site.data.navigation.zh %}
+            {% assign lang_url = "/" %}
+            {% assign lang_icon = "/images/en.svg" %}
+            {% assign lang_label = "English" %}
+          {% else %}
+            {% assign nav_items = site.data.navigation.en %}
+            {% assign lang_url = "/zh-cn/" %}
+            {% assign lang_icon = "/images/cn.svg" %}
+            {% assign lang_label = "中文" %}
+          {% endif %}
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
+            <a href="{{ lang_url }}" target="_self">
+              <img class="svg" src="{{ lang_icon }}" width="20pt">
+              {{ lang_label }}
+            </a>
+          </li>
+          {% for link in nav_items %}
+            <li class="masthead__menu-item"><a href="{{ link.url }}" target="_self">{{ link.title }}</a></li>
+          {% endfor %}
+        </ul>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>

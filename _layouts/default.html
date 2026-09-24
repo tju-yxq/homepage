@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+
+  <body>
+
+    {% include browser-upgrade.html %}
+    {% include masthead.html %}
+
+    <div id="main" role="main">
+      {% include sidebar.html %}
+
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+        <div class="page__inner-wrap">
+          <section class="page__content" itemprop="text">
+            {{ content }}
+          </section>
+        </div>
+      </article>
+    </div>
+
+    {% include scripts.html %}
+
+<div class="footer_site">
+<hr/>
+<div class="footer_copyright">
+  {% if page.lang == 'zh' %}
+  © 2026 喻新强 · 基于&nbsp
+  <a class="page_a" href="https://github.com/RayeRen/acad-homepage.github.io">acad-homepage</a>&nbsp模板 ·
+  由 <a class="page_a" href="https://pages.github.com/">GitHub Pages</a> 提供支持
+  {% else %}
+  © 2026 Xinqiang Yu · Based on the&nbsp
+  <a class="page_a" href="https://github.com/RayeRen/acad-homepage.github.io">acad-homepage</a>&nbsptemplate ·
+  Powered by <a class="page_a" href="https://pages.github.com/">GitHub Pages</a>
+  {% endif %}
+</div>
+</div>
+  </body>
+</html>

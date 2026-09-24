@@ -1,0 +1,39 @@
+# main links
+# "en" is used by the English homepage (/), "zh" by the Chinese page (/zh-cn/).
+en:
+  - title: "About"
+    url: "/#about-me"
+
+  - title: "News"
+    url: "/#news"
+
+  - title: "Education"
+    url: "/#education"
+
+  - title: "Publications"
+    url: "/#publications"
+
+  - title: "Honors & Awards"
+    url: "/#honors"
+
+  - title: "Experience"
+    url: "/#experience"
+
+zh:
+  - title: "简介"
+    url: "/zh-cn/#about-me"
+
+  - title: "动态"
+    url: "/zh-cn/#news"
+
+  - title: "教育经历"
+    url: "/zh-cn/#education"
+
+  - title: "论文"
+    url: "/zh-cn/#publications"
+
+  - title: "荣誉奖项"
+    url: "/zh-cn/#honors"
+
+  - title: "经历"
+    url: "/zh-cn/#experience"
