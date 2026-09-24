@@ -62,7 +62,7 @@ My research interests include:
 Coming soon — ongoing work on personalized LLM safety and inference performance of text-to-video models.
 
 <!-- Template for publications — copy, uncomment and edit:
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Venue 2026</div><img src='images/paper-thumb.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Venue 2026</div><img src='/images/paper-thumb.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 -	`Xinqiang Yu`, Author Two, Author Three. Paper title. *Journal / Conference*, 2026.

@@ -59,7 +59,7 @@ author_profile: true
 待更新 —— 目前在开展个性化大模型安全、文生视频模型推理性能方向的研究工作。
 
 <!-- 论文条目模板 — 复制、取消注释并修改：
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">会议/期刊 2026</div><img src='images/paper-thumb.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">会议/期刊 2026</div><img src='/images/paper-thumb.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 -	`喻新强`, 作者二, 作者三. 论文标题. *期刊 / 会议*, 2026.

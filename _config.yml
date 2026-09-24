@@ -23,7 +23,7 @@ baidu_site_verification  :
 # Site Author (English, default)
 author:
   name             : "Yu Xinqiang"
-  avatar           : "images/avatar.png"
+  avatar           : "/images/avatar.png"
   bio              : "Undergraduate in Cyberspace Security"
   description      : "Undergraduate student in Cyberspace Security at Tianjin University, working on trustworthy AI and LLM safety."
   location         : "Tianjin, China"
@@ -63,7 +63,7 @@ author:
 # Site Author (Chinese, shown on the /zh-cn/ page)
 author_zh:
   name             : "喻新强"
-  avatar           : "images/avatar.png"
+  avatar           : "/images/avatar.png"
   bio              : "网络空间安全专业本科生"
   description      : "天津大学网络空间安全专业本科生，研究方向为可信人工智能与大模型安全。"
   location         : "中国 天津"
