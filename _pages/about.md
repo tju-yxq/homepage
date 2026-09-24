@@ -17,7 +17,7 @@ I am **Xinqiang Yu** (喻新强), an undergraduate student in Cyberspace Securit
 My research interests include:
 - **AI for AI** — automating AI research with AI. My work includes **AutoSFT**, a multi-agent harness that automates SFT data research by iteratively rewriting the training data recipe while the training stack stays frozen, and **equiNAS**, a typed DSL for certified evolution of equivariant architectures, where every LLM-proposed mutation is machine-checked for type safety, equivariance, and dimension consistency before any GPU time is spent.
 - **LLM Safety** — post-training safety alignment of large language models: safety-aware preference optimization, personalized safety adaptation, and multi-turn jailbreak robustness, explored through a research internship on personalized LLM safety at China Mobile.
-- **Multi-Agent Systems** — multi-agent collaboration for security and competition. Previously: an adversarial multi-agent scoring system (China Collegiate Computer Design Competition) and multi-agent RL (NeurIPS Lux AI Challenge, Kaggle bronze). Currently: building an **AutoHunter-style multi-agent system for automated SRC vulnerability discovery**, with specialized agents for target collection, tool-driven reconnaissance, exploitability review, and mass-exploitation checking — humans only as final reviewers.
+- **Multi-Agent Systems** — multi-agent collaboration for security and competition. Previously: an adversarial multi-agent scoring system (Chinese Collegiate Computing Competition, 4C) and multi-agent RL (NeurIPS Lux AI Season 3, Kaggle bronze). Currently: building an **AutoHunter-style multi-agent system for automated SRC vulnerability discovery**, with specialized agents for target collection, tool-driven reconnaissance, exploitability review, and mass-exploitation checking — humans only as final reviewers.
 
 <span class='anchor' id='news'></span>
 
@@ -35,14 +35,14 @@ My research interests include:
 
 ## 🏆 Competition News
 
-- *2026.8* 🥉 National Third Prize in the 9th China University Intelligent Robot Creative Competition.
-- *2026.8* 🥉 National Third Prize in the 19th China College Student Computer Design Competition.
-- *2026.7* 🥇 First Prize (finals) in the 23rd National College Student Information Security and Countermeasures Contest (ISCC).
+- *2026.8* 🥉 National Third Prize in the 9th China Collegiate Intelligent Robot Creative Competition.
+- *2026.8* 🥉 National Third Prize in the 19th Chinese Collegiate Computing Competition (4C).
+- *2026.7* 🥇 First Prize (finals) in the 23rd Information Security and Countermeasures Contest (ISCC).
 - *2026.5* 🥇 First Prize in the Huawei Software Elite Challenge (Beijing-Tianjin-Northeast China Region), advancing to the global finals.
-- *2026.5* 🏅 Meritorious Winner (M Prize) in the Mathematical Contest in Modeling (MCM/ICM).
-- *2026.4* 🥈 National Second Prize in the 10th Huawei ICT Competition (Practice Track, Ascend AI).
-- *2025.3* 🥉 Bronze Medal in the Kaggle NeurIPS 2024 Lux AI Challenge (Season 3), reaching the global top 15.
-- *2024.12* 🥇 First Prize in the 16th National College Student Mathematics Competition (ranked 7th in Tianjin).
+- *2026.5* 🏅 Meritorious Winner in the Mathematical Contest in Modeling (MCM).
+- *2026.4* 🥈 National Second Prize in the Practice Competition (Ascend AI Track) of the 10th Huawei ICT Competition.
+- *2025.3* 🥉 Bronze Medal in the NeurIPS 2024 - Lux AI Season 3 competition on Kaggle, reaching the global top 15.
+- *2024.12* 🥇 First Prize in the 16th Chinese Mathematics Competitions (CMC), ranked 7th in Tianjin.
 
 <span class='anchor' id='education'></span>
 
