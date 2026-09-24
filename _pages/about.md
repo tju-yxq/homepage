@@ -29,7 +29,7 @@ My research interests include:
 
 - *2026.04* 🎉 Our paper "Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents" was published at the **KnowFM Workshop @ ACL 2026**. [[Paper]](https://aclanthology.org/2026.knowfm-1.10/)
 - *2026.03* Completed a research internship on personalized LLM safety and trustworthy alignment at China Mobile.
-- *2025.10* Started research on inference performance analysis of text-to-video generation models at the Networked Systems Lab.
+- *2025.10* Joined TankLab at Tianjin University, working on inference performance analysis of text-to-video generation models and multi-model hybrid deployment for inference and training.
 <!-- Template for future updates — copy the line below and edit it:
 - *2026.XX* 🎉 Our paper "Paper Title" was accepted to **Venue**. [[Paper]]() [[Code]]()
 -->
@@ -38,23 +38,22 @@ My research interests include:
 
 ## 🏆 Competition News
 
-- *2026* 🥇 First Prize (finals) in the 23rd National College Student Information Security and Countermeasures Contest (ISCC).
-- *2026* 🥇 First Prize in the Huawei Software Elite Challenge (Beijing-Tianjin-Northeast China Region), advancing to the global finals.
-- *2026* 🥈 National Second Prize in the Huawei ICT Competition (Ascend AI Track), after a First Prize in the regional round.
-- *2026* 🏅 Meritorious Winner (M Prize) in the Mathematical Contest in Modeling (MCM/ICM).
-- *2026* 🥉 National Third Prize in the 9th China University Intelligent Robot Creative Competition.
-- *2025* 🏅 Honorable Mention (H Prize) in the Mathematical Contest in Modeling (MCM/ICM).
-- *2025* 🥇 First Prize in the 16th National College Student Mathematics Competition (ranked 7th in Tianjin).
-- *2025* 🥉 Third Prize in the "Cloud-Intelligence Cup" AI+ Application Innovation Competition.
-- *2024* 🥉 Bronze Medal in the Kaggle NeurIPS 2024 Lux AI Challenge (Season 3), reaching the global top 15.
+- *2026.8* 🥉 National Third Prize in the 9th China University Intelligent Robot Creative Competition.
+- *2026.8* 🥉 National Third Prize in the 19th China College Student Computer Design Competition.
+- *2026.7* 🥇 First Prize (finals) in the 23rd National College Student Information Security and Countermeasures Contest (ISCC).
+- *2026.5* 🥇 First Prize in the Huawei Software Elite Challenge (Beijing-Tianjin-Northeast China Region), advancing to the global finals.
+- *2026.5* 🏅 Meritorious Winner (M Prize) in the Mathematical Contest in Modeling (MCM/ICM).
+- *2026.4* 🥈 National Second Prize in the 10th Huawei ICT Competition (Practice Track, Ascend AI).
+- *2025.3* 🥉 Bronze Medal in the Kaggle NeurIPS 2024 Lux AI Challenge (Season 3), reaching the global top 15.
+- *2024.12* 🥇 First Prize in the 16th National College Student Mathematics Competition (ranked 7th in Tianjin).
 
 <span class='anchor' id='education'></span>
 
 # 🎓 Education
 
 - *2024.09 - 2028.06 (expected)*, [Tianjin University](https://www.tju.edu.cn/), B.Eng. in Cyberspace Security, Tianjin, China
-  - Highest single-semester weighted score: 95.49 / 100
-  - Core courses: Natural Language Processing, Data Structures, Database Systems, Computer Networks, Computer Systems, Operating Systems
+  - Highest single-semester weighted score: 95.49 / 100; academic-year ranking: 2/102 by weighted average, 1/102 by comprehensive evaluation
+  - Core courses: Natural Language Processing, Algorithm Design and Analysis, Database Systems, Computer Networks, Computer Organization, Operating Systems
 
 <span class='anchor' id='publications'></span>
 
@@ -78,38 +77,9 @@ Plain list entry:
 - Author One, `Xinqiang Yu`, Author Three. Paper title. *Journal / Conference*, 2026. [[Paper]]() [[Code]]()
 -->
 
-<span class='anchor' id='honors'></span>
-
-# 🏅 Honors & Awards
-
-- *2025* NITORI International Scholarship
-- *2025* Second Prize, 19th China College Student Software Innovation Competition (North China Region)
-- *2026* Third Prize, 9th China University Intelligent Robot Creative Competition (selection round: Second Prize)
-- *2026* First Prize, 23rd National College Student Information Security and Countermeasures Contest (regional round)
-- *2026* First Prize, Huawei Software Elite Challenge (Beijing-Tianjin-Northeast China Region)
-- *2026* National Second Prize + Regional First Prize, Huawei ICT Competition (Ascend AI Track)
-- *2026* Meritorious Winner, Mathematical Contest in Modeling (MCM/ICM)
-- *2025* Honorable Mention, Mathematical Contest in Modeling (MCM/ICM)
-- *2025* First Prize, 16th National College Student Mathematics Competition (7th in Tianjin)
-- *2025* Third Prize, "Cloud-Intelligence Cup" AI+ Application Innovation Competition
-- *2024* Bronze Medal, Kaggle NeurIPS 2024 Lux AI Challenge (Season 3)
-
-**Other awards**
-- Second Prize, China Collegiate Computing Contest — Big Data Challenge (North China Region)
-- Second Prize, Tianjin Municipal College Mathematics Competition
-- National Second Prize, National Red Panorama Resource Creative Exhibition Competition
-- First Prize, Tianjin College Student Energy Conservation & Social Practice Competition
-- National Third Prize, China College Student Computer Design Competition
-- Semifinalist, National College Student Information Security Contest
-- Outstanding Student Cadre of the Communist Youth League; Outstanding Social Practice Team and "Reading Star" of Tianjin University
-
-**Certifications**
-- NISP Level I (National Information Security Test Program)
-- CET-4 / CET-6
-
 <span class='anchor' id='experience'></span>
 
 # 💻 Experience
 
-- *2025.10 -*, Research on inference performance analysis of text-to-video generation models, Networked Systems Lab, Tianjin University
+- *2025.10 -*, Research on inference performance analysis of text-to-video models and multi-model hybrid deployment for inference and training, TankLab, Tianjin University
 - *2026*, Research Intern (online), China Mobile — personalized LLM safety and trustworthy alignment, concluded 2026.03

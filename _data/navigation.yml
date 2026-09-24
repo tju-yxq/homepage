@@ -13,9 +13,6 @@ en:
   - title: "Publications"
     url: "/#publications"
 
-  - title: "Honors & Awards"
-    url: "/#honors"
-
   - title: "Experience"
     url: "/#experience"
 
@@ -31,9 +28,6 @@ zh:
 
   - title: "论文"
     url: "/zh-cn/#publications"
-
-  - title: "荣誉奖项"
-    url: "/zh-cn/#honors"
 
   - title: "经历"
     url: "/zh-cn/#experience"
