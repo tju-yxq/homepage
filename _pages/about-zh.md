@@ -27,9 +27,6 @@ author_profile: true
 - *2026.04* 🎉 论文《Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents》发表于 **ACL 2026 KnowFM Workshop**。[[论文]](https://aclanthology.org/2026.knowfm-1.10/)
 - *2026.03* 在中国移动完成个性化大模型安全与可信对齐方向的研究实习。
 - *2025.10* 加入天津大学TankLab实验室，开展文生视频模型推理性能分析研究和多模型混合部署推理训练研究。
-<!-- 后续更新模板 — 复制下面一行并修改：
-- *2026.XX* 🎉 论文《论文标题》被 **会议/期刊** 录用。[[论文]]() [[代码]]()
--->
 
 <span class='anchor' id='competition-news'></span>
 
