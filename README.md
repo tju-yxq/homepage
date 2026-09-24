@@ -2,8 +2,8 @@
 
 基于 [acad-homepage](https://github.com/RayeRen/acad-homepage.github.io) 模板的个人学术主页，部署在 GitHub Pages。
 
-- **English (default):** `https://www.yxq0413.top/`
-- **中文:** `https://www.yxq0413.top/zh-cn/`
+- **English (default):** `https://tju-yxq.github.io/`
+- **中文:** `https://tju-yxq.github.io/zh-cn/`
 
 页面右上角导航栏第一个按钮可在中英文之间切换。
 
@@ -16,7 +16,6 @@
 | `_config.yml` | 站点与个人信息（名称、邮箱、GitHub、头像、中英文侧边栏资料） |
 | `_data/navigation.yml` | 中英文两套导航栏标题 |
 | `images/avatar.png` | 侧边栏头像 |
-| `CNAME` | 自定义域名（www.yxq0413.top），不要删除 |
 
 ## 常用修改
 
