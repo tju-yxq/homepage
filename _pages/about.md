@@ -27,6 +27,8 @@ My research interests include:
 
 ## 📄 Paper News
 
+- *2026.07 - 2026.09* Visiting student at Zhongguancun Academy, Beijing.
+- *2026.05* Joined Tsinghua Shenzhen International Graduate School as a Research Assistant.
 - *2026.04* 🎉 Our paper "Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents" was published at the **KnowFM Workshop @ ACL 2026**. [[Paper]](https://aclanthology.org/2026.knowfm-1.10/)
 - *2026.03* Completed a research internship on personalized LLM safety and trustworthy alignment at China Mobile.
 - *2025.10* Joined TankLab at Tianjin University, working on inference performance analysis of text-to-video generation models and multi-model hybrid deployment for inference and training.
@@ -78,5 +80,7 @@ Plain list entry:
 
 # 💻 Experience
 
+- *2026.07 - 2026.09*, Visiting Student, Zhongguancun Academy, Beijing
+- *2026.05 -*, Research Assistant, Tsinghua Shenzhen International Graduate School
 - *2025.10 -*, Research on inference performance analysis of text-to-video models and multi-model hybrid deployment for inference and training, TankLab, Tianjin University
 - *2026*, Research Intern (online), China Mobile — personalized LLM safety and trustworthy alignment, concluded 2026.03
