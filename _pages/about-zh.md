@@ -25,7 +25,6 @@ author_profile: true
 ## 📄 论文动态
 
 - *2026.07 - 2026.09* 赴北京中关村学院访问交流。
-- *2026.05* 加入清华大学深圳国际研究生院，担任研究助理（Research Assistant）。
 - *2026.04* 🎉 论文《Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents》发表于 **ACL 2026 KnowFM Workshop**。[[论文]](https://aclanthology.org/2026.knowfm-1.10/)
 - *2026.03* 在中国移动完成个性化大模型安全与可信对齐方向的研究实习。
 - *2025.10* 加入天津大学TankLab实验室，开展文生视频模型推理性能分析研究和多模型混合部署推理训练研究。
@@ -79,6 +78,5 @@ author_profile: true
 # 💻 经历
 
 - *2026.07 - 2026.09*，访问学生，北京中关村学院
-- *2026.05 -*，研究助理（Research Assistant），清华大学深圳国际研究生院
 - *2025.10 -*，文生视频模型推理性能分析研究，天津大学TankLab实验室
 - *2026*，中国移动研究实习生（线上）—— 个性化大模型安全与可信对齐，2026.03 结题
