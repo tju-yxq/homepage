@@ -2,10 +2,16 @@
 
 基于 [acad-homepage](https://github.com/RayeRen/acad-homepage.github.io) 模板的个人学术主页，部署在 GitHub Pages。
 
-- **English (default):** `https://tju-yxq.github.io/`
-- **中文:** `https://tju-yxq.github.io/zh-cn/`
+- **English (default):** `https://tju-yxq.github.io/homepage/`
+- **中文:** `https://tju-yxq.github.io/homepage/zh-cn/`
+- 站点总览（含笔记 wiki）：`https://tju-yxq.github.io/`
 
 页面右上角导航栏第一个按钮可在中英文之间切换。
+
+> **注意 baseurl**
+> 本仓库是 GitHub Pages **项目站点**，挂在 `https://tju-yxq.github.io/homepage/` 下，
+> 因此 `_config.yml` 里必须保留 `baseurl: "/homepage"`，模板里所有站内链接都走
+> `relative_url` 过滤器。改仓库名或换自定义域名时这两处要同步改。
 
 ## 目录结构
 
@@ -40,10 +46,16 @@
 ## 本地预览
 
 ```bash
-bundle exec jekyll serve   # 需要 Ruby + Jekyll
-# 或使用 Docker：
-docker run --rm -v "$PWD:/srv/jekyll" -p 4000:4000 jekyll/jekyll jekyll serve
+# 本地没有 /homepage 前缀，所以要用空 baseurl
+bundle exec jekyll serve --baseurl ""     # 需要 Ruby + Jekyll
+
+# 或使用 Docker（该镜像已含 Jekyll，同样要清空 baseurl）：
+docker run --rm -v "$PWD:/srv/jekyll" -p 4000:4000 jekyll/jekyll \
+  jekyll serve --baseurl "" --watch
 ```
+
+浏览器打开 `http://127.0.0.1:4000/`。**不要**用带 baseurl 的方式本地预览，
+否则资源路径会指向 `http://127.0.0.1:4000/homepage/...` 而 404。
 
 ## 部署
 
