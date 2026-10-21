@@ -8,8 +8,11 @@
 # Site Settings
 title                    : "Yu Xinqiang"
 description              : "Undergraduate student in Cyberspace Security at Tianjin University"
-repository               : "tju-yxq/tju-yxq.github.io"
+repository               : "tju-yxq/homepage"
 url                      : "https://tju-yxq.github.io"
+# 学术主页现在挂在 https://tju-yxq.github.io/homepage/ ，必须设置 baseurl。
+# 本地预览时用空 baseurl：bundle exec jekyll serve --baseurl ""
+baseurl                  : "/homepage"
 google_scholar_stats_use_cdn : false
 
 # google analytics

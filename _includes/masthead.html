@@ -16,13 +16,13 @@
             {% assign lang_label = "中文" %}
           {% endif %}
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
-            <a href="{{ lang_url }}" target="_self">
-              <img class="svg" src="{{ lang_icon }}" width="20pt">
+            <a href="{{ lang_url | relative_url }}" target="_self">
+              <img class="svg" src="{{ lang_icon | relative_url }}" width="20pt">
               {{ lang_label }}
             </a>
           </li>
           {% for link in nav_items %}
-            <li class="masthead__menu-item"><a href="{{ link.url }}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
